@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "WILDS 装備最適化 LAB",
+  "short_name": "WILDS LAB",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#243a32",
+  "theme_color": "#243a32",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
